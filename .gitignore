@@ -1,0 +1,12 @@
+﻿# Berkas sistem
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Sementara
+*.log
+*.tmp
