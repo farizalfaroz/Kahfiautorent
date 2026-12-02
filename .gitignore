@@ -10,3 +10,6 @@ desktop.ini
 # Sementara
 *.log
 *.tmp
+
+# Arsip unggahan
+*.zip
