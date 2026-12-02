@@ -246,7 +246,7 @@ Logo, deskripsi singkat (`Rental mobil lepas kunci dan dengan driver profesional
 
 ### 6.10 Elemen tambahan
 - **Tombol WhatsApp mengambang** (pojok kanan bawah, ke Admin 1), ukuran 56 px, tidak menutupi konten penting di HP.
-- Bagian **FAQ** (opsional, ditambahkan setelah desain disetujui; lihat 9.6).
+- Bagian **FAQ**: 6 pertanyaan dalam akordeon `<details>` (tanpa JavaScript), memakai skema `FAQPage`. **Tidak ada** pertanyaan atau jawaban seputar syarat dan ketentuan.
 
 ---
 
@@ -634,6 +634,7 @@ Urutan berdasarkan dampak. Kerjakan **setelah** versi dasar tayang dan stabil.
 | 2026-11-30 | **Seksi klien: 2 baris berjalan otomatis** — baris 1 ke kanan, baris 2 ke kiri, 24 detik per putaran, berhenti saat `prefers-reduced-motion`. 6 logo per baris di PC, 4 di HP. |
 | 2026-11-30 | **Galeri memakai 15 foto** termasuk foto bengkel `galeri (1)` (Autocare 88). Batas maksimal 15 tetap dipenuhi. |
 | 2026-11-30 | Artboard FigCraft `Desain CV. Kahfi Autorent.figcraft` dibuat: *Beranda PC - 1440* dan *Beranda HP - 390*. Aset turunan di `_review/design-assets/`. |
+| 2026-12-02 | Bagian FAQ ditambahkan: 6 pertanyaan (lepas kunci vs driver, cara booking, sewa mingguan/bulanan, pengantaran unit, area layanan, sewa perusahaan/instansi/keluarga) dengan skema `FAQPage`, menu FAQ, tanpa topik syarat & ketentuan. |
 | 2026-12-02 | Triton dan Hilux jadi **1.700K**. SEO teknis: `robots.txt`, `sitemap.xml`, `404.html`, `.htaccess` (HTTPS, kompresi, cache, header keamanan); JSON-LD dilengkapi `geo`, `areaServed`, `hasMap`, `openingHoursSpecification`, `currenciesAccepted`; title dipendekkan ke 58 karakter; description diperbarui (12 armada, 350K). Audit 30 pemeriksaan lulus. |
 | 2026-12-02 | Setiap kartu mobil menampilkan catatan *Spesial Price untuk sewa mingguan & bulanan*. |
 | 2026-12-02 | Revisi customer: Zenix diganti unit 2026, tambah Xpander 500K dan Hiace 2.200K (12 armada, grid 4 kolom); harga ditulis format K; deskripsi Lepas Kunci dan Driver diperbarui; keunggulan pertama jadi Free Pengantaran Unit (bandara, hotel, kantor, rumah); klien diperluas ke perusahaan dan individu dengan 24 logo (termasuk BNI, BTN, Sinarmas, Kaltimtara, PLN, Jasa Raharja, Kimia Farma, Pegadaian, Pama, Sucifindo, BPN, Kejaksaan, Dinas Perikanan); catatan *Syarat dan Ketentuan Berlaku pada kartu Lepas Kunci; hak cipta jadi 2017. |

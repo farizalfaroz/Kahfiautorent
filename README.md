@@ -51,6 +51,7 @@ lalu buka `http://localhost:8000`.
 - Warna, tipografi, dan ukuran diambil dari artboard FigCraft `Desain V. Kahfi Autorent.figcraft`.
 - Palet merah `#D91A17` dipakai untuk aksi saja; kontras teks sudah diuji (≥ 4,5:1).
 - `prefers-reduced-motion` dihormati.
+- Bagian FAQ memakai `<details>` (tanpa JavaScript) dan skema `FAQPage`.
 - Font Inter & Barlow Condensed berlisensi SIL Open Font License 1.1.
 
 Panduan proyek lengkap ada di [`PANDUAN-PROYEK.md`](PANDUAN-PROYEK.md).
