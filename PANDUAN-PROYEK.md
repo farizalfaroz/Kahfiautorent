@@ -31,9 +31,9 @@ Kanvas desain **"Desain Web CV. Kahfi Autorent"** berisi dua artboard: *Beranda 
 
 Delapan ketentuan ini tidak boleh dilanggar atau dikurangi.
 
-1. **10 mobil** tampil lengkap dengan harga. Setiap mobil punya **card booking** yang otomatis mengarah ke WhatsApp dengan teks berisi nama mobil tersebut.
+1. **12 mobil** tampil lengkap dengan harga (format ringkas: `350K`). Setiap mobil punya **card booking** yang otomatis mengarah ke WhatsApp dengan teks berisi nama mobil tersebut.
 2. Nama rental ditulis persis: **CV. Kahfi Autorent**.
-3. Layanan: **Lepas Kunci** atau **Include Driver Professional**.
+3. Layanan: **Lepas Kunci** atau **Dengan Driver Profesional**.
 4. Ada **card khusus sosial media**: Instagram, Facebook, dan **WhatsApp 2 admin**.
 5. **Syarat dan ketentuan TIDAK diperlihatkan** di website (lihat aturan di bagian 10).
 6. **Galeri maksimal 15 gambar**.
@@ -59,21 +59,26 @@ Bahan di bawah ini harus lengkap sebelum tahap build. Selama belum ada, gunakan 
 - [ ] Domain website final
 - [ ] File logo asli (idealnya SVG atau PNG transparan)
 
-### 3.2 Armada (10 mobil)
-Harga pada daftar armada ditampilkan sebagai harga mulai dari.
+### 3.2 Armada (12 mobil)
+
+Harga ditampilkan sebagai **harga mulai dari** dengan format ringkas (satuan K), misalnya `350K`.
 
 | No | Nama mobil | Harga mulai dari | Foto |
 |---|---|---|---|
-| 1 | Agya | Mulai Rp 350.000 | `agya.webp` |
-| 2 | Brio | Mulai Rp 350.000 | `brio.webp` |
-| 3 | Avanza facelift | Mulai Rp 350.000 | `avanza-facelift.webp` |
-| 4 | New Avanza | Mulai Rp 400.000 | `new-avanza.webp` |
-| 5 | Rush / Terios | Mulai Rp 450.000 | `rush-terios.webp` |
-| 6 | Innova Reborn | Mulai Rp 550.000 | `innova-reborn.webp` |
-| 7 | Innova Zenix | Mulai Rp 700.000 | `innova-zenix.webp` |
-| 8 | Triton | Mulai Rp 1.600.000 | `triton.webp` |
-| 9 | Hilux | Mulai Rp 1.600.000 | `hilux.webp` |
-| 10 | Fortuner | Mulai Rp 2.500.000 | `fortuner.webp` |
+| 1 | Agya | 350K | `01-agya-800.webp` |
+| 2 | Brio | 350K | `02-brio-800.webp` |
+| 3 | Avanza facelift | 350K | `03-avanza-facelift-800.webp` |
+| 4 | New Avanza | 400K | `04-new-avanza-800.webp` |
+| 5 | Rush / Terios | 450K | `05-rush-terios-800.webp` |
+| 6 | Xpander | 500K | `11-xpander-800.webp` |
+| 7 | Innova Reborn | 550K | `06-innova-reborn-800.webp` |
+| 8 | Innova Zenix | 700K | `07-innova-zenix-800.webp` |
+| 9 | Triton | 1.700K | `08-triton-800.webp` |
+| 10 | Hilux | 1.700K | `09-hilux-800.webp` |
+| 11 | Hiace | 2.200K | `12-hiace-800.webp` |
+| 12 | Fortuner | 2.500K | `10-fortuner-800.webp` |
+
+Tersedia **sewa harian, mingguan, dan bulanan**. Di PC grid armada 4 kolom (12 kartu = 3 baris).
 
 ### 3.3 Foto
 - [ ] 1 foto hero (mobil unggulan)
@@ -198,18 +203,18 @@ Urutan dari atas ke bawah pada `index.html`:
 
 ### 6.3 Layanan (`#layanan`)
 Dua kartu:
-1. **Lepas Kunci**: bawa mobil sendiri sesuai jadwal.
-2. **Dengan Driver Profesional**: driver berpengalaman yang mengemudi.
+1. **Lepas Kunci**: mobil dalam kondisi siap jalan dan terjamin kebersihan. Kartu ini memuat catatan kecil `*Syarat dan Ketentuan Berlaku` (tanpa tautan).
+2. **Dengan Driver Profesional**: driver berpengalaman, rapi, dan selalu mengutamakan safety driving.
 
 Masing-masing berisi ikon, judul (H3), deskripsi singkat, 3 poin, dan tautan "Pesan lewat WhatsApp".
 
 ### 6.4 Armada (`#armada`)
 - 10 kartu mobil dalam grid: `repeat(auto-fit, minmax(210px, 1fr))` (PC 5 kolom, tablet 2-3, HP 1-2 kolom).
-- Isi tiap kartu: foto, **nama mobil (H3)**, harga dengan format **Mulai Rp xxx.xxx**, tombol **Booking via WhatsApp**. Jangan tampilkan kolom tipe atau jumlah kursi.
+- Isi tiap kartu: foto, **nama mobil (H3)**, harga format ringkas (**Mulai 350K / hari**), catatan **Spesial Price untuk sewa mingguan & bulanan**, tombol **Booking via WhatsApp**. Jangan tampilkan kolom tipe atau jumlah kursi.
 - Tombol booking berupa **tautan `<a>` biasa** ke `wa.me` (tidak bergantung JavaScript). Lihat format di bagian 7.
 
 ### 6.5 Keunggulan
-Empat poin ringkas dengan ikon: Armada Siap Jalan, Driver Profesional, Harga Jelas, Booking Cepat. **Tidak boleh memuat klaim angka atau statistik yang tidak terbukti** (contoh "1000+ pelanggan").
+Empat poin ringkas dengan ikon: Free Pengantaran Unit (bandara, hotel, kantor, rumah area sekitar kota), Driver Profesional, Harga Jelas, Booking Cepat. **Tidak boleh memuat klaim angka atau statistik yang tidak terbukti** (contoh "1000+ pelanggan").
 
 ### 6.6 Galeri (`#galeri`)
 - **15 gambar**, grid persegi 1:1: 5 kolom di PC, 3 kolom di HP dan tablet.
@@ -217,10 +222,10 @@ Empat poin ringkas dengan ikon: Armada Siap Jalan, Driver Profesional, Harga Jel
 - Tanpa JavaScript, klik gambar membuka file gambar besar (peningkatan bertahap).
 - Lightbox memakai elemen `<dialog>`, bisa ditutup dengan tombol Esc dan tombol Tutup, fokus keyboard terkelola.
 
-### 6.7 Dipercaya Perusahaan (`#klien`)
-- Logo klien ditampilkan **statis** dalam beberapa baris, rata tengah, tanpa animasi.
+### 6.7 Dipercaya Perusahaan dan Individu (`#klien`)
+- Logo klien ditampilkan **statis** dalam beberapa baris, rata tengah, tanpa animasi. Saat ini 24 logo perusahaan/instansi.
 - 6 logo per baris di PC, 3 logo per baris di HP.
-- Jumlah logo mengikuti kesepakatan pemilik (Bank Kaltimtara tidak ditampilkan).
+- Pelanggan **perorangan** juga disebutkan di deskripsi bagian ini.
 - Logo dalam format SVG/WebP kecil, tampil seragam (abu-abu atau warna asli, pilih satu gaya).
 - Tiap logo wajib punya `alt` berisi nama perusahaan.
 - Karena tidak ada animasi, aturan `prefers-reduced-motion` hanya berlaku untuk transisi hover.
@@ -237,7 +242,7 @@ Empat poin ringkas dengan ikon: Armada Siap Jalan, Driver Profesional, Harga Jel
 - Jika peta menggunakan embed, gunakan URL embed resmi yang sudah diverifikasi dan muat secara lazy agar tidak memperlambat halaman.
 
 ### 6.9 Footer
-Logo, deskripsi singkat (`Rental mobil lepas kunci dan dengan driver profesional di [Kota]` + alamat), hak cipta `© 2026 CV. Kahfi Autorent`. **Tidak ada tautan ke syarat dan ketentuan.**
+Logo, deskripsi singkat (`Rental mobil lepas kunci dan dengan driver profesional di [Kota]` + alamat), hak cipta `© 2017 CV. Kahfi Autorent`. **Tidak ada tautan ke syarat dan ketentuan.**
 
 ### 6.10 Elemen tambahan
 - **Tombol WhatsApp mengambang** (pojok kanan bawah, ke Admin 1), ukuran 56 px, tidak menutupi konten penting di HP.
@@ -482,7 +487,7 @@ Sitemap: https://DOMAIN-ANDA/sitemap.xml
 
 ## 10. Aturan khusus: syarat dan ketentuan
 
-- Syarat dan ketentuan **tidak ditampilkan** di website dalam bentuk apa pun: tidak ada halaman, section, pop-up, tautan di footer, atau tooltip.
+- Syarat dan ketentuan **tidak ditampilkan** di website dalam bentuk apa pun: tidak ada halaman, section, pop-up, tautan di footer, atau tooltip. **Pengecualian yang disetujui pemilik (2026-12-02):** kartu Lepas Kunci boleh memuat catatan teks kecil `*Syarat dan Ketentuan Berlaku` tanpa tautan.
 - Teks WhatsApp otomatis menanyakan **tanggal sewa, durasi, dan layanan** agar admin langsung bisa menyampaikan persyaratan lewat chat.
 - FAQ dan deskripsi layanan tidak memuat poin yang berfungsi sebagai syarat dan ketentuan.
 - Catatan saran (bukan kewajiban): pertimbangkan menambahkan satu kalimat netral seperti "Persyaratan lengkap kami sampaikan melalui WhatsApp" agar calon penyewa tidak merasa ada yang disembunyikan. **Hanya ditambahkan jika pemilik menyetujui.**
@@ -629,6 +634,9 @@ Urutan berdasarkan dampak. Kerjakan **setelah** versi dasar tayang dan stabil.
 | 2026-11-30 | **Seksi klien: 2 baris berjalan otomatis** — baris 1 ke kanan, baris 2 ke kiri, 24 detik per putaran, berhenti saat `prefers-reduced-motion`. 6 logo per baris di PC, 4 di HP. |
 | 2026-11-30 | **Galeri memakai 15 foto** termasuk foto bengkel `galeri (1)` (Autocare 88). Batas maksimal 15 tetap dipenuhi. |
 | 2026-11-30 | Artboard FigCraft `Desain CV. Kahfi Autorent.figcraft` dibuat: *Beranda PC - 1440* dan *Beranda HP - 390*. Aset turunan di `_review/design-assets/`. |
+| 2026-12-02 | Triton dan Hilux jadi **1.700K**. SEO teknis: `robots.txt`, `sitemap.xml`, `404.html`, `.htaccess` (HTTPS, kompresi, cache, header keamanan); JSON-LD dilengkapi `geo`, `areaServed`, `hasMap`, `openingHoursSpecification`, `currenciesAccepted`; title dipendekkan ke 58 karakter; description diperbarui (12 armada, 350K). Audit 30 pemeriksaan lulus. |
+| 2026-12-02 | Setiap kartu mobil menampilkan catatan *Spesial Price untuk sewa mingguan & bulanan*. |
+| 2026-12-02 | Revisi customer: Zenix diganti unit 2026, tambah Xpander 500K dan Hiace 2.200K (12 armada, grid 4 kolom); harga ditulis format K; deskripsi Lepas Kunci dan Driver diperbarui; keunggulan pertama jadi Free Pengantaran Unit (bandara, hotel, kantor, rumah); klien diperluas ke perusahaan dan individu dengan 24 logo (termasuk BNI, BTN, Sinarmas, Kaltimtara, PLN, Jasa Raharja, Kimia Farma, Pegadaian, Pama, Sucifindo, BPN, Kejaksaan, Dinas Perikanan); catatan *Syarat dan Ketentuan Berlaku pada kartu Lepas Kunci; hak cipta jadi 2017. |
 | 2026-12-01 | Implementasi situs: galeri jadi grid persegi 5 kolom (PC), logo klien statis rata tengah tanpa animasi, logo Bank Kaltimtara dihapus. |
 | 2026-11-30 | Revisi pemilik: judul layanan jadi *Layanan yang Kami Tawarkan* (isi kartu di tengah); istilah *Include Driver* diganti *Dengan Driver Profesional*; *10 mobil siap jalan* jadi *Armada siap jalan*; keunggulan pertama jadi *Free Pengantaran Area Sekitar Kota*; galeri jadi *Galeri Armada Kami*; klien jadi *Dipercaya Perusahaan*; kontak jadi *Temukan Kami* dengan blok Hubungi & Ikuti Kami (2 WhatsApp + Instagram + Facebook, bertaut); brand ditulis **CV. Kahfi Autorent**. |
 | 2026-11-30 | Catatan terbuka: logo brand masih raster (`Logo.jpg`), perlu SVG/PNG transparan; logo Polres Berau hasil retouch manual, sebaiknya diganti versi resmi. |
