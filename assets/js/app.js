@@ -93,4 +93,44 @@
       if (pemicuTerakhir) pemicuTerakhir.focus();
     });
   }
+
+  /* ---------- 4. Pemilih admin pada tombol WhatsApp mengambang ---------- */
+  var grupWa = document.querySelector(".wa-grup");
+  if (grupWa) {
+    var tombolWa = grupWa.querySelector(".wa-mengambang");
+    var pilihanWa = grupWa.querySelector(".wa-pilihan");
+    var tautanPertama = pilihanWa ? pilihanWa.querySelector("a") : null;
+    var waTerbuka = false;
+
+    var aturPilihan = function (buka, pindahFokus) {
+      if (!pilihanWa || !tombolWa) return;
+      waTerbuka = buka;
+      pilihanWa.hidden = !buka;
+      tombolWa.setAttribute("aria-expanded", buka ? "true" : "false");
+      if (buka && pindahFokus && tautanPertama) tautanPertama.focus();
+      if (!buka && pindahFokus) tombolWa.focus();
+    };
+
+    tombolWa.addEventListener("click", function (e) {
+      // tanpa JS, tautan ini tetap membuka WhatsApp
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      aturPilihan(!waTerbuka, true);
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && waTerbuka) aturPilihan(false, true);
+    });
+
+    document.addEventListener("click", function (e) {
+      if (waTerbuka && !e.target.closest(".wa-grup")) aturPilihan(false, false);
+    });
+
+    // setelah salah satu admin dipilih, panel ditutup
+    if (pilihanWa) {
+      pilihanWa.addEventListener("click", function (e) {
+        if (e.target.closest("a")) aturPilihan(false, false);
+      });
+    }
+  }
 })();
