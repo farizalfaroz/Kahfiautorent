@@ -48,7 +48,7 @@ Bahan di bawah ini harus lengkap sebelum tahap build. Selama belum ada, gunakan 
 
 ### 3.1 Identitas dan kontak
 - [ ] Kota / area layanan utama: `[Kota]`
-- [x] Alamat garasi: Jalan Mangga 3 (ujung), Tanjung Redeb, Berau, Kaltim, Indonesia
+- [x] Alamat garasi: Jalan Mangga 3 (ujung), Karang Ambun, Kec. Tj. Redeb, Kabupaten Berau, Kalimantan Timur 77315 — **disamakan dengan Google Business Profile**
 - [x] Jam operasional: 24 jam
 - [x] Nomor kontak **Riky**: 082326099364 (tautan WhatsApp: `6282326099364`)
 - [x] Nomor kontak **Nursita**: 082153214949 (tautan WhatsApp: `6282153214949`)
@@ -635,6 +635,7 @@ Urutan berdasarkan dampak. Kerjakan **setelah** versi dasar tayang dan stabil.
 | 2026-11-30 | **Seksi klien: 2 baris berjalan otomatis** — baris 1 ke kanan, baris 2 ke kiri, 24 detik per putaran, berhenti saat `prefers-reduced-motion`. 6 logo per baris di PC, 4 di HP. |
 | 2026-11-30 | **Galeri memakai 15 foto** termasuk foto bengkel `galeri (1)` (Autocare 88). Batas maksimal 15 tetap dipenuhi. |
 | 2026-11-30 | Artboard FigCraft `Desain CV. Kahfi Autorent.figcraft` dibuat: *Beranda PC - 1440* dan *Beranda HP - 390*. Aset turunan di `_review/design-assets/`. |
+| 2026-12-02 | Alamat diselaraskan dengan Google Business Profile: *Jalan Mangga 3 (ujung), Karang Ambun, Kec. Tj. Redeb, Kabupaten Berau, Kalimantan Timur 77315* — di kartu kontak, keterangan peta, footer, `PostalAddress` (+`postalCode`), dan profil Google ditambahkan ke `sameAs`. |
 | 2026-12-02 | Bagian **Kata Pelanggan** ditambahkan: 6 ulasan Google verbatim (Anta Fadel Muhammad, Dicky Rendra, Hermawan Mawan, Mikhael Sopians, Fitsal Sayid Rachman, Salimnur Permadi), rating 5,0 dari 67 ulasan, tautan ke halaman ulasan Google. Ditempatkan antara klien dan FAQ. |
 | 2026-12-02 | Bagian FAQ ditambahkan: 6 pertanyaan (lepas kunci vs driver, cara booking, sewa mingguan/bulanan, pengantaran unit, area layanan, sewa perusahaan/instansi/keluarga) dengan skema `FAQPage`, menu FAQ, tanpa topik syarat & ketentuan. |
 | 2026-12-02 | Triton dan Hilux jadi **1.700K**. SEO teknis: `robots.txt`, `sitemap.xml`, `404.html`, `.htaccess` (HTTPS, kompresi, cache, header keamanan); JSON-LD dilengkapi `geo`, `areaServed`, `hasMap`, `openingHoursSpecification`, `currenciesAccepted`; title dipendekkan ke 58 karakter; description diperbarui (12 armada, 350K). Audit 30 pemeriksaan lulus. |
