@@ -17,9 +17,9 @@ assets/
   js/app.js             menu HP, lightbox galeri, header
   fonts/                Inter + Barlow Condensed (woff2, subset latin)
   img/
-    mobil/              10 foto armada 800×800
+    mobil/              12 foto armada 800×800
     galeri/             15 thumbnail + versi besar
-    klien/              11 logo klien
+    klien/              24 logo klien
     hero-800.webp       gambar hero (LCP)
     hero-1080.webp
     og-image.jpg        preview WhatsApp/Facebook 1200×630
