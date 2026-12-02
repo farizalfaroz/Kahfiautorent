@@ -393,6 +393,8 @@ ul { list-style: none; }
   padding: 0 0 16px; max-width: 64ch;
   font-size: 14px; line-height: 1.65; color: var(--muted);
 }
+.faq__baris { display: block; }
+.faq__baris + .faq__baris { margin-top: 7px; }
 
 /* ---------- Kontak ---------- */
 .kontak { background: var(--light); }
