@@ -367,6 +367,43 @@ ul { list-style: none; }
 }
 .klien__logo img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
 
+/* ---------- Ulasan Google ---------- */
+.ulasan { background: var(--white); border-top: 1px solid var(--line); }
+
+.ulasan__nilai {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  margin-top: 12px;
+  font-size: 14px; color: var(--muted);
+}
+.ulasan__nilai strong { color: var(--text); font-weight: 700; }
+.ulasan__bintang { display: inline-flex; gap: 2px; color: var(--red); }
+.ulasan__bintang .ikon { width: 16px; height: 16px; }
+
+.ulasan__grid { display: grid; gap: 16px; margin-top: 28px; grid-template-columns: 1fr; }
+
+.ulasan__kartu {
+  display: flex; flex-direction: column; gap: 14px; height: 100%;
+  margin: 0; padding: 22px 20px;
+  background: var(--white);
+  border: 1px solid var(--line); border-radius: var(--r-kartu);
+}
+.ulasan__kartu blockquote {
+  margin: 0; font-size: 14.5px; line-height: 1.65; color: var(--text);
+}
+.ulasan__kartu blockquote::before {
+  content: "\201C";
+  display: block; margin-bottom: 2px;
+  font-family: var(--font-judul); font-size: 40px; line-height: .5;
+  color: #eccfce;
+}
+.ulasan__kartu figcaption { display: grid; gap: 2px; margin-top: auto; }
+.ulasan__kartu figcaption strong { font-size: 13.5px; font-weight: 600; }
+.ulasan__kartu figcaption span {
+  font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted);
+}
+
+.ulasan__aksi { margin-top: 28px; display: flex; }
+
 /* ---------- FAQ ---------- */
 .faq { background: var(--white); border-top: 1px solid var(--line); }
 .faq__daftar { display: grid; gap: 12px; margin-top: 28px; max-width: 920px; }
@@ -553,6 +590,7 @@ ul { list-style: none; }
   .btn--kartu .pendek { display: none; }
 
   .klien__grid { gap: 24px 18px; }
+  .ulasan__grid { grid-template-columns: repeat(2, 1fr); }
   .klien__logo { width: 132px; height: 58px; }
 
   .kontak__dua { grid-template-columns: 1fr; }
@@ -610,6 +648,7 @@ ul { list-style: none; }
   .galeri__item { border-radius: 8px; }
 
   .klien__grid { margin-top: 36px; gap: 30px 22px; }
+  .ulasan__grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .klien__logo { width: 168px; height: 72px; }
 
   .kontak__dua { grid-template-columns: 560px 1fr; gap: 24px; align-items: start; }

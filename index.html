@@ -33,7 +33,7 @@
   <link rel="preload" href="assets/img/hero-800.webp" as="image"
     imagesrcset="assets/img/hero-800.webp 800w, assets/img/hero-1080.webp 1080w" imagesizes="(max-width: 900px) 90vw, 560px">
 
-  <link rel="stylesheet" href="assets/css/style.css?v=8">
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
 
   <script type="application/ld+json">
   {
@@ -143,6 +143,7 @@
   <symbol id="i-wheel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M3.6 12h5.4M15 12h5.4"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4-4.6 6-7.4 6-10a6 6 0 10-12 0c0 2.6 2 5.4 6 10z"/><circle cx="12" cy="11" r="2.2"/></symbol>
   <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5-5.9-3.2-5.9 3.2 1.2-6.5L2.5 9.5l6.6-.9z"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h3l1.5 4-2 1.4a12 12 0 006.1 6.1L16 12.5 20 14v3c0 1-.8 2-2 2A15 15 0 014 5c0-1.2 1-2 2-2z"/></symbol>
 </svg>
   <a class="lewati" href="#konten">Lewati ke isi utama</a>
@@ -567,6 +568,49 @@
     </div>
   </section>
 
+  <section class="bagian ulasan" id="ulasan" aria-labelledby="judul-ulasan">
+    <div class="isi">
+    <header class="kepala">
+      <h2 id="judul-ulasan">Kata Pelanggan</h2>
+      <p class="ulasan__nilai">
+      <span class="ulasan__bintang" role="img" aria-label="Lima dari lima bintang"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-star"/></svg><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-star"/></svg></span>
+      <span><strong>5,0</strong> dari 67 ulasan di Google Maps</span>
+      </p>
+    </header>
+    <div class="ulasan__grid">
+      <figure class="ulasan__kartu">
+      <blockquote>Rekomen banget sih soalnya mobil nya bersih banget dan pelayanan nya ramah banget.. okelah pokoknya</blockquote>
+      <figcaption><strong>Anta Fadel Muhammad</strong><span>Ulasan Google</span></figcaption>
+      </figure>
+      <figure class="ulasan__kartu">
+      <blockquote>Pelayanan Di Rental Kahfi Autorent Sangat Memuaskan, Dan Juga Kebersihan Mobil Selalu Terjaga Nomer 1, The Best Pokoknya Bagi Yang Memakai Jasa Rental Di Kahfi Auto Rent</blockquote>
+      <figcaption><strong>Dicky Rendra</strong><span>Ulasan Google</span></figcaption>
+      </figure>
+      <figure class="ulasan__kartu">
+      <blockquote>Unit terawat, pelayanan fast respon kami nyaman memakai jasa Kahfi Autorent</blockquote>
+      <figcaption><strong>Hermawan Mawan</strong><span>Ulasan Google</span></figcaption>
+      </figure>
+      <figure class="ulasan__kartu">
+      <blockquote>Ga sia sia nemu tempat ini, rekomended banget, owernya juga ramah pwoll, next pengen order lagi</blockquote>
+      <figcaption><strong>Mikhael Sopians</strong><span>Ulasan Google</span></figcaption>
+      </figure>
+      <figure class="ulasan__kartu">
+      <blockquote>Sangat Puas Dengan fast respon Owner Dan Unit&quot;nya Semua Bersih, Terawat, Harum Dijamin Para Tamu Balik Lagi Rental Di KAHFI AUTORENT</blockquote>
+      <figcaption><strong>Fitsal Sayid Rachman</strong><span>Ulasan Google</span></figcaption>
+      </figure>
+      <figure class="ulasan__kartu">
+      <blockquote>Pelayanannyaa ramah unitnya bersih dan baru dan harga terjangkau nda rugi rental di sini</blockquote>
+      <figcaption><strong>Salimnur Permadi</strong><span>Ulasan Google</span></figcaption>
+      </figure>
+    </div>
+    <p class="ulasan__aksi">
+      <a class="btn btn--ringan" href="https://search.google.com/local/reviews?placeid=ChIJGZZYnOz1DTIRxUFuerbeXow&q=RENTAL+MOBIL+CV.+KAHFI+AUTORENT&hl=id&gl=ID" target="_blank" rel="noopener">
+      Lihat semua ulasan di Google
+      </a>
+    </p>
+    </div>
+  </section>
+
   <section class="bagian faq" id="faq" aria-labelledby="judul-faq">
     <div class="isi">
     <header class="kepala">
@@ -694,6 +738,6 @@
   <img class="lightbox__gambar" src="assets/img/galeri/armada-01.webp" alt="Foto armada CV. Kahfi Autorent" width="1200" height="900">
   </dialog>
 
-  <script src="assets/js/app.js?v=8" defer></script>
+  <script src="assets/js/app.js?v=9" defer></script>
 </body>
 </html>
