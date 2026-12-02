@@ -56,7 +56,7 @@ Bahan di bawah ini harus lengkap sebelum tahap build. Selama belum ada, gunakan 
 - [x] Facebook: `Kahfi Autorent Berau`
 - [x] Tautan lokasi Google Maps: https://maps.app.goo.gl/pkURJCHiTp6HC5M69?g_st=ac
 - [ ] Link Google Business Profile (jika sudah ada)
-- [ ] Domain website final
+- [x] Domain website final: **https://kahfiautorent.web.id** (canonical, og:url, sitemap, robots). Versi `www` dan `http` dialihkan 301 ke bentuk ini lewat `.htaccess`.
 - [ ] File logo asli (idealnya SVG atau PNG transparan)
 
 ### 3.2 Armada (12 mobil)
@@ -635,6 +635,8 @@ Urutan berdasarkan dampak. Kerjakan **setelah** versi dasar tayang dan stabil.
 | 2026-11-30 | **Seksi klien: 2 baris berjalan otomatis** — baris 1 ke kanan, baris 2 ke kiri, 24 detik per putaran, berhenti saat `prefers-reduced-motion`. 6 logo per baris di PC, 4 di HP. |
 | 2026-11-30 | **Galeri memakai 15 foto** termasuk foto bengkel `galeri (1)` (Autocare 88). Batas maksimal 15 tetap dipenuhi. |
 | 2026-11-30 | Artboard FigCraft `Desain CV. Kahfi Autorent.figcraft` dibuat: *Beranda PC - 1440* dan *Beranda HP - 390*. Aset turunan di `_review/design-assets/`. |
+| 2026-12-02 | Optimasi performa: varian gambar responsif (mobil 400w, galeri 320w) lewat `srcset`, hero dikompres ulang (1080w 61 KB, 800w 45 KB), kontras label footer diperbaiki (#8a92a3). Lighthouse mobile: **Performance 96 · Accessibility 100 · Best Practices 100 · SEO 100**, FCP 1,2 s · LCP 2,5 s · TBT 140 ms · CLS 0 · total 421 KiB. |
+| 2026-12-02 | Domain final dipasang: **https://kahfiautorent.web.id** di canonical, `og:url`, `og:image`, JSON-LD, `sitemap.xml`, dan `robots.txt`. Audit naik ke 36 pemeriksaan, semua lulus. Catatan deploy: aktifkan SSL lebih dulu, baru unggah `.htaccess` yang memaksa HTTPS. |
 | 2026-12-02 | Alamat diselaraskan dengan Google Business Profile: *Jalan Mangga 3 (ujung), Karang Ambun, Kec. Tj. Redeb, Kabupaten Berau, Kalimantan Timur 77315* — di kartu kontak, keterangan peta, footer, `PostalAddress` (+`postalCode`), dan profil Google ditambahkan ke `sameAs`. |
 | 2026-12-02 | Bagian **Kata Pelanggan** ditambahkan: 6 ulasan Google verbatim (Anta Fadel Muhammad, Dicky Rendra, Hermawan Mawan, Mikhael Sopians, Fitsal Sayid Rachman, Salimnur Permadi), rating 5,0 dari 67 ulasan, tautan ke halaman ulasan Google. Ditempatkan antara klien dan FAQ. |
 | 2026-12-02 | Bagian FAQ ditambahkan: 6 pertanyaan (lepas kunci vs driver, cara booking, sewa mingguan/bulanan, pengantaran unit, area layanan, sewa perusahaan/instansi/keluarga) dengan skema `FAQPage`, menu FAQ, tanpa topik syarat & ketentuan. |

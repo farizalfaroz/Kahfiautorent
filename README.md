@@ -39,12 +39,15 @@ python -m http.server 8000
 
 lalu buka `http://localhost:8000`.
 
-## Yang masih menunggu keputusan pemilik
+## Deploy
 
-1. **Domain** — semua penanda `https://DOMAIN-ANDA` di `index.html`, `robots.txt`, dan `sitemap.xml`
-   perlu diganti setelah domain ditentukan.
-2. **URL profil Facebook** — sekarang memakai tautan pencarian sebagai penanda.
-3. **Hosting** — `.htaccess` disiapkan untuk Apache/cPanel; hosting statis tidak memerlukannya.
+1. **Aktifkan SSL** (Let's Encrypt / AutoSSL di cPanel) untuk `kahfiautorent.web.id`.
+2. Unggah seluruh isi folder ini ke `public_html`.
+3. Baru setelah SSL aktif, pastikan `.htaccess` ikut terunggah — berkas itu memaksa
+   `http → https` dan `www → tanpa www`. Kalau diunggah sebelum SSL aktif, situs bisa tidak terbuka.
+4. Daftarkan domain di **Google Search Console**, kirim `sitemap.xml`, minta pengindeksan halaman utama.
+
+Hosting statis tanpa Apache boleh mengabaikan `.htaccess`.
 
 ## Catatan teknis
 

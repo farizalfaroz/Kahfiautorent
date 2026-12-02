@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://DOMAIN-ANDA/</loc>
+    <loc>https://kahfiautorent.web.id/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://DOMAIN-ANDA/assets/img/og-image.jpg</image:loc>
+      <image:loc>https://kahfiautorent.web.id/assets/img/og-image.jpg</image:loc>
       <image:title>Rental Mobil CV. Kahfi Autorent Berau</image:title>
     </image:image>
   </url>

@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://DOMAIN-ANDA/sitemap.xml
+Sitemap: https://kahfiautorent.web.id/sitemap.xml
