@@ -8,10 +8,10 @@ Seluruh font dan gambar di-host sendiri (self-hosted).
 
 ```
 index.html              halaman utama
-404.html                halaman tidak ditemukan (menyusul)
-robots.txt              aturan crawler (menyusul)
-sitemap.xml             peta situs (menyusul)
-.htaccess               aturan Apache/cPanel (menyusul)
+404.html                halaman tidak ditemukan
+robots.txt              aturan crawler + penunjuk sitemap
+sitemap.xml             peta situs (1 URL)
+.htaccess               HTTPS, kompresi, cache, keamanan, 404
 assets/
   css/style.css         satu-satunya stylesheet
   js/app.js             menu HP, lightbox galeri, header
