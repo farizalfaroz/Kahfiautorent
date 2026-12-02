@@ -541,12 +541,13 @@ ul { list-style: none; }
   position: fixed; right: 16px; bottom: 16px; z-index: 30;
   display: inline-flex; align-items: center; justify-content: center;
   width: 56px; height: 56px;
-  background: var(--red); color: var(--white);
+  background: var(--wa); color: var(--white);
   border-radius: 50%;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, .28);
+  box-shadow: 0 8px 20px rgba(9, 11, 16, .22);
+  transition: background-color .15s ease, transform .15s ease;
 }
 .wa-mengambang .ikon { width: 26px; height: 26px; }
-.wa-mengambang:hover { background: #b91513; }
+.wa-mengambang:hover { background: #1fbf58; transform: translateY(-1px); }
 
 /* ---------- Lightbox ---------- */
 .lightbox {
