@@ -42,6 +42,7 @@
   --red: #d91a17;
   --red-dark: #ff5a54;
   --red-light: #c4120f;
+  --wa: #25d366;          /* hijau resmi WhatsApp */
 
   --r-kartu: 14px;
   --r-tombol: 10px;
@@ -324,7 +325,7 @@ ul { list-style: none; }
   border: 1px solid var(--line); border-radius: var(--r-tombol);
 }
 .btn--kartu:hover { border-color: var(--muted); }
-.btn--kartu .ikon { color: var(--red-light); }
+.btn--kartu .ikon { color: var(--wa); }
 .btn--kartu .panjang { display: none; }
 .btn--kartu .pendek { display: inline; }
 
