@@ -105,6 +105,7 @@ kahfi-autorent/
 ├── index.html
 ├── sewa-mobil-lepas-kunci-berau/index.html
 ├── sewa-mobil-dengan-driver-berau/index.html
+├── sewa-avanza-berau/index.html
 ├── sewa-hiace-berau/index.html
 ├── sewa-innova-berau/index.html
 ├── 404.html
@@ -639,6 +640,7 @@ Urutan berdasarkan dampak. Kerjakan **setelah** versi dasar tayang dan stabil.
 | 2026-11-30 | **Seksi klien: 2 baris berjalan otomatis** — baris 1 ke kanan, baris 2 ke kiri, 24 detik per putaran, berhenti saat `prefers-reduced-motion`. 6 logo per baris di PC, 4 di HP. |
 | 2026-11-30 | **Galeri memakai 15 foto** termasuk foto bengkel `galeri (1)` (Autocare 88). Batas maksimal 15 tetap dipenuhi. |
 | 2026-11-30 | Artboard FigCraft `Desain CV. Kahfi Autorent.figcraft` dibuat: *Beranda PC - 1440* dan *Beranda HP - 390*. Aset turunan di `_review/design-assets/`. |
+| 2026-12-03 | Halaman **/sewa-avanza-berau/** ditambahkan (Avanza facelift 350K & New Avanza 400K), menyusul halaman Hiace dan Innova. Sitemap jadi 6 URL, tautan di beranda bertambah. |
 | 2026-12-03 | Empat halaman pendukung ditambahkan: **/sewa-mobil-lepas-kunci-berau/**, **/sewa-mobil-dengan-driver-berau/**, **/sewa-hiace-berau/**, **/sewa-innova-berau/**. Masing-masing punya judul & deskripsi unik, `Service` + `BreadcrumbList` + `FAQPage`, tabel harga, dan tautan balik ke beranda. Beranda menaut keempatnya lewat baris "Selengkapnya". Sitemap jadi 5 URL. |
 | 2026-12-02 | Judul halaman disamakan dengan Google Business Profile: *Rental Mobil Berau - CV. Kahfi Autorent* (39 karakter), dipakai di 	itle, og:title, dan 	witter:title. |
 | 2026-12-02 | Optimasi performa: varian gambar responsif (mobil 400w, galeri 320w) lewat `srcset`, hero dikompres ulang (1080w 61 KB, 800w 45 KB), kontras label footer diperbaiki (#8a92a3). Lighthouse mobile: **Performance 96 · Accessibility 100 · Best Practices 100 · SEO 100**, FCP 1,2 s · LCP 2,5 s · TBT 140 ms · CLS 0 · total 421 KiB. |
