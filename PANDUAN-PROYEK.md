@@ -59,7 +59,9 @@ Bahan di bawah ini harus lengkap sebelum tahap build. Selama belum ada, gunakan 
 - [x] Domain website final: **https://kahfiautorent.web.id** (canonical, og:url, sitemap, robots). Versi `www` dan `http` dialihkan 301 ke bentuk ini lewat `.htaccess`.
 - [ ] File logo asli (idealnya SVG atau PNG transparan)
 
-### 3.2 Armada (12 mobil)
+### 3.2 Armada (12 tipe, 25 unit)
+
+Total unit fisik 25 buah yang tersebar pada 12 tipe di bawah. Situs menulis “25 unit siap jalan”; kartu armada menampilkan 12 tipe.
 
 Harga ditampilkan sebagai **harga mulai dari** dengan format ringkas (satuan K), misalnya `350K`.
 
@@ -103,8 +105,12 @@ Tersedia **sewa harian, mingguan, dan bulanan**. Di PC grid armada 4 kolom (12 k
 ```
 kahfi-autorent/
 ├── index.html
+├── rental-mobil-tanjung-redeb/index.html
+├── sewa-mobil-bandara-berau/index.html
 ├── sewa-mobil-lepas-kunci-berau/index.html
 ├── sewa-mobil-dengan-driver-berau/index.html
+├── sewa-mobil-untuk-proyek-berau/index.html
+├── sewa-mobil-bulanan-berau/index.html
 ├── sewa-avanza-berau/index.html
 ├── sewa-hiace-berau/index.html
 ├── sewa-innova-berau/index.html
@@ -640,6 +646,7 @@ Urutan berdasarkan dampak. Kerjakan **setelah** versi dasar tayang dan stabil.
 | 2026-11-30 | **Seksi klien: 2 baris berjalan otomatis** — baris 1 ke kanan, baris 2 ke kiri, 24 detik per putaran, berhenti saat `prefers-reduced-motion`. 6 logo per baris di PC, 4 di HP. |
 | 2026-11-30 | **Galeri memakai 15 foto** termasuk foto bengkel `galeri (1)` (Autocare 88). Batas maksimal 15 tetap dipenuhi. |
 | 2026-11-30 | Artboard FigCraft `Desain CV. Kahfi Autorent.figcraft` dibuat: *Beranda PC - 1440* dan *Beranda HP - 390*. Aset turunan di `_review/design-assets/`. |
+| 2026-12-03 | Empat halaman berbasis area & kebutuhan ditambahkan: **/rental-mobil-tanjung-redeb/**, **/sewa-mobil-bandara-berau/**, **/sewa-mobil-untuk-proyek-berau/**, **/sewa-mobil-bulanan-berau/**. Beranda memakai hub tautan 3 kolom (Layanan · Area & kebutuhan · Pilihan unit). Jumlah unit diperbarui menjadi **25 unit**. Sitemap jadi 10 URL. |
 | 2026-12-03 | Halaman **/sewa-avanza-berau/** ditambahkan (Avanza facelift 350K & New Avanza 400K), menyusul halaman Hiace dan Innova. Sitemap jadi 6 URL, tautan di beranda bertambah. |
 | 2026-12-03 | Empat halaman pendukung ditambahkan: **/sewa-mobil-lepas-kunci-berau/**, **/sewa-mobil-dengan-driver-berau/**, **/sewa-hiace-berau/**, **/sewa-innova-berau/**. Masing-masing punya judul & deskripsi unik, `Service` + `BreadcrumbList` + `FAQPage`, tabel harga, dan tautan balik ke beranda. Beranda menaut keempatnya lewat baris "Selengkapnya". Sitemap jadi 5 URL. |
 | 2026-12-02 | Judul halaman disamakan dengan Google Business Profile: *Rental Mobil Berau - CV. Kahfi Autorent* (39 karakter), dipakai di 	itle, og:title, dan 	witter:title. |
