@@ -8,6 +8,10 @@ Seluruh font dan gambar di-host sendiri (self-hosted).
 
 ```
 index.html              halaman utama
+sewa-mobil-lepas-kunci-berau/    halaman layanan
+sewa-mobil-dengan-driver-berau/  halaman layanan
+sewa-hiace-berau/       halaman unit
+sewa-innova-berau/      halaman unit
 404.html                halaman tidak ditemukan
 robots.txt              aturan crawler + penunjuk sitemap
 sitemap.xml             peta situs (1 URL)
